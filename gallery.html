@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery – Citadel Family Foundation</title>
+  <meta name="description" content="Photo gallery of Citadel Family Foundation programmes and events – celebrating compassion, outreach, and community impact." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" class="logo" aria-label="Citadel Family Foundation">
+          <img src="logo/cff-logo.svg" alt="Citadel Family Foundation logo" class="logo-img">
+          <span class="logo-text">Citadel Family Foundation</span>
+        </a>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#programmes">Programmes</a></li>
+          <li><a href="index.html#impact">Impact</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="index.html#donate" class="btn btn-solid">Donate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section hero hero-small">
+      <div class="container">
+        <h1>Our Gallery</h1>
+        <p>Explore moments from our outreaches, celebrations, and programmes that inspire hope and change.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTIONS -->
+    <section id="gallery" class="section">
+      <div class="container">
+
+        <!-- ANNIVERSARY -->
+        <div class="gallery-block">
+          <h2>Anniversary Highlights</h2>
+          <p>Memorable moments from our annual celebrations, arranged by year.</p>
+          <div class="gallery-grid">
+            <img src="images/IMG-20251007-WA0103.jpg" alt="CFF Anniversary 2022">
+            <img src="images/IMG-20251007-WA0106.jpg" alt="CFF Anniversary 2023">
+            <img src="images/IMG-20251007-WA0109.jpg" alt="CFF Anniversary 2024">
+          </div>
+        </div>
+
+        <!-- PRISON OUTREACH -->
+        <div class="gallery-block">
+          <h2>Prison Outreach</h2>
+          <p>Snapshots from our prison visits — bringing hope and restoration to inmates.</p>
+          <div class="gallery-grid">
+            <img src="images/prison outreach/IMG-20251007-WA0099.jpg" alt="Prison Outreach 1">
+            <img src="images/prison outreach/IMG-20251007-WA0100.jpg" alt="Prison Outreach 2">
+          </div>
+        </div>
+
+        <!-- WIDOWS & ORPHANAGE -->
+        <div class="gallery-block">
+          <h2>Widows & Orphanage Outreach</h2>
+          <p>Photos from our visits providing love, essentials, and empowerment to widows and orphaned children.</p>
+          <div class="gallery-grid">
+            <img src="images/widows and orphans/IMG-20251007-WA0075.jpg" alt="Widows and Orphanage Outreach 1">
+            <img src="images/widows and orphans/IMG-20251007-WA0079.jpg" alt="Widows and Orphanage Outreach 2">
+            <img src="images/widows and orphans/IMG-20251007-WA0087.jpg" alt="Widows and Orphanage Outreach 3">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Citadel Family Foundation. Registered charity in England & Wales.</p>
+      <ul class="social">
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Twitter</a></li>
+      </ul>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
